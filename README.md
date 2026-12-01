@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="http://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg" width="120" align="middle" alt="Logo Stm" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://reactnative.dev/" target="_blank"><img src="https://storage.letterto.site/assets/react_native.svg" width="120" align="middle" alt="ReactNative Logo" /></a>
+</p>
+
 # Kontribusi
 Kode sumber untuk aplikasi android, menggunakan React Native dengan Expo.
 
@@ -117,15 +123,17 @@ Selesai!
 ## Update
 Sebelum memulai coding, ada baiknya untuk memperbarui data di lokal dengan cara:
 - Buka terminal dengan direktori folder proyek
-- Jalankan <code>git pull</code>
+- Jalankan <code>git checkout master</code>
+- Lalu <code>git pull origin master</code>
 
 ## Deployment
 Sudah selesai codingnya? waktunya deployment!
 - Sebelum deploy, silahkan ke file app.json > lalu naikkan versinya, misal jika sekarang versi 1.1.1 maka selanjutnya versi 1.1.2 (jangan pernah lupa!)
-- Push ke github dengan cara <code>git push -u origin master</code>, Anda harus punya izin sebagai collabolator
-- Jika sudah, jalankan <code>eas build --platform android --profile production</code> dan buka <a href='https://expo.dev/' target='blank_'>expo.dev</a> untuk memantau logs
-- Jika build sudah selesai, silahkan unduh aplikasi dan kirim ke Telegram Saya untuk cek
-- Aplikasi siap di publish jika memenuhi persyaratan.
+- Buat branch Anda sendiri dengan cara <code>git checkout -b [nama-branch]</code>
+- Jalankan <code>git add .</code>
+- Lalu <code>git commit -m [pesan commit]</code>, gunakan commit message yang clear
+- Push ke github dengan cara <code>git push -u [nama-branch]</code>
+- Jika sudah, silahkan buat PR (Pull Request) di github dan akan direview
 
 ## Thanks
 Terimakasih telah ikut membantu berkontribusi dalam proyek ini, mari kita membuat proyek tetap hidup dan mudah bagi semua orang.
