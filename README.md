@@ -23,7 +23,7 @@ Build untuk production dan development menggunakan layanan cloud (<a href='https
 
 ### Clone
 Untuk berkontribusi ke dalam proyek ini, silahkan ikuti petunjuk berikut:
-- Clone repository ini ke komputer Anda (lokal) dengan cara: <code>git clone https://github.com/TheAlexSandro/PBLScanner.git</code>
+- Clone repository ini ke komputer Anda (lokal) dengan cara: <code>git clone https://github.com/pblsmekensa/PBLScanner.git</code>
 
 ### Membuat Environment
 Anda harus membuat environment dulu agar aplikasi bekerja dengan baik di lokal
