@@ -17,9 +17,9 @@ Sebelum memulai, Anda harus menyiapkan hal berikut:
 Jangan lupa untuk set up android studionya dulu, pastikan bagian Android SDK Platform-Tools tercentang.
 
 ### Tentang Expo
-Build untuk production dan development menggunakan layanan cloud (expo.dev)
+Build untuk production dan development menggunakan layanan cloud (<a href='https://expo.dev/' target='blank_'>expo.dev</a>)
 - Jika belum memiliki akun, silahkan membuat akun dulu
-- Hubungi Telegram: <a href='https://t.me/kcpix' target='_blank'>@kcpix</a> agar saya dapat memasukkan Anda ke organisasi
+- Hubungi Telegram saya agar saya dapat memasukkan Anda ke organisasi
 
 ### Clone
 Untuk berkontribusi ke dalam proyek ini, silahkan ikuti petunjuk berikut:
@@ -41,16 +41,17 @@ Untuk melakukan test, Anda dapat menggunakan emulator atau menggunakan hp Androi
 ### Dengan Emulator
 Silahkan membuat emulator dulu dengan Android Studio
 - Set up Android Studio jika belum hingga muncul tampilan berikut:
-<img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/fe44d754-cb75-4562-8476-8facb42a1b2f" />
+- <img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/fe44d754-cb75-4562-8476-8facb42a1b2f" />
 - Buka menu More Actions
-<img width="292" height="152" alt="image" src="https://github.com/user-attachments/assets/eb582914-dc33-4b29-9c3e-e41f98c70feb" />
+- <img width="292" height="152" alt="image" src="https://github.com/user-attachments/assets/eb582914-dc33-4b29-9c3e-e41f98c70feb" />
 - Pilih Virtual Device Manager
-<img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/6395ec62-dcdc-4bfe-b59e-e73526b800d8" />
+- <img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/6395ec62-dcdc-4bfe-b59e-e73526b800d8" />
 - Tekan pada Add a new device
-<img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/4492efb4-5afa-4b57-97ed-c94b3d2826e4" />
+- <img width="710" height="560" alt="image" src="https://github.com/user-attachments/assets/4492efb4-5afa-4b57-97ed-c94b3d2826e4" />
 - Lalu pilih jenis perangkat Phone dan model mana saja, saya akan memakai Pixel 7 Pro
 - Jika sudah tekan Next
-<img width="688" height="560" alt="image" src="https://github.com/user-attachments/assets/7659e6d6-7d01-4d17-ab0d-8cb7eb970fdb" />
+- <img width="688" height="560" alt="image" src="https://github.com/user-attachments/assets/7659e6d6-7d01-4d17-ab0d-8cb7eb970fdb" />
+
 - Pilih sistem image dengan logo bintang
 - Dan tekan Finish
 - Buka terminal dan kemudian jalankan <code>npx expo start --android</code>
@@ -68,8 +69,7 @@ Atau Anda juga dapat build file development Anda sendiri dengan cara:
 
 <b>Cara menjalankan di hp:</b>
 - Buka hp dan pergi ke pengaturan > pergi ke tentang perangkat > klik pada versi > tekan 7x pada nomor kompilasi > masukkan sandi hp jika diminta
-- Lalu ke pengaturan tambahan > opsi developer > aktifkan USB debugging
-- Persiapkan tools <code>adb</code>, jika Anda sudah set up Android Studio dan mencentang bagian Android SDK Platform-Tools, jika Anda tidak mencentangnya silahkan buka Android Studio lagi
+- Persiapkan tools <code>adb</code>, jika Anda sudah set up Android Studio dan mencentang bagian Android SDK Platform-Tools maka lewati langkah ini, jika Anda tidak mencentangnya silahkan buka Android Studio lagi
 - <img width="273" height="244" alt="image" src="https://github.com/user-attachments/assets/91c01ee4-1c9b-4f7f-aecf-489319742832" />
 - Pergi ke Settings
 - <img width="688" height="501" alt="image" src="https://github.com/user-attachments/assets/1c0cff0c-a968-4183-8264-e44ea5c5619f" />
@@ -79,9 +79,11 @@ Atau Anda juga dapat build file development Anda sendiri dengan cara:
 - <img width="510" height="344" alt="image" src="https://github.com/user-attachments/assets/7c7b7bba-5a6b-4cea-ac9e-876d102c66c8" />
 - Tunggu hingga selesai, jika sudah tekan Finish
 
+### Tutorial Testing
 Anda dapat test dengan kabel atau wifi (wireless)
 
 - Test dengan kabel
+  - Masuk ke pengaturan tambahan > opsi developer > aktifkan USB debugging
   - Persiapkan kabel USB Type-C/Bukan
   - Sambungkan antara hp dan komputer
   - <img width="270" height="276" alt="image" src="https://github.com/user-attachments/assets/f63524ba-81c6-4efd-a1dc-5636e3cbe713" />
@@ -90,8 +92,8 @@ Anda dapat test dengan kabel atau wifi (wireless)
   - Tekan Izinkan
   - Cek di terminal dengan perintah <code>adb devices</code>, jika muncul list perangkat maka berhasil
 - Test dengan wifi (wireless)
+  - Masuk ke pengaturan tambahan > opsi developer > aktifkan wireless debugging
   - Komputer dan hp harus disambungkan dengan jaringan wifi yang sama dan tidak boleh menggunakan VPN
-  - Masuk ke opsi developer di hp > cari menu wireless debugging dan aktifkan
   - <img width="450" height="276" alt="image" src="https://github.com/user-attachments/assets/9b2c80fd-35de-4611-8693-488bdf9beea0" />
   - Tekan Izinkan
   - Masuk ke menu wireless debuggingnya dan tekan pada sambungkan perangkat dengan kode penyambung
@@ -109,9 +111,9 @@ Anda dapat test dengan kabel atau wifi (wireless)
 Selesai!
 
 ### Cara menjalankan development server
-Cara ini hanya jika Anda menggunakan hp untuk test dan bukan emulator
+Cara ini diperlukan hanya jika Anda menggunakan file aplikasi development build baik di hp maupun di emulator
 
-Sebelum memulai pastikan file aplikasi versi development build sudah terinstall di hp Anda, jika sudah lanjut ke:
+Sebelum memulai pastikan file aplikasi versi development build sudah terinstall di hp/emulator Anda, jika sudah lanjut ke:
 - Buka terminal dan jalankan <code>npx expo start --dev-client --lan</code>
 - Akan muncul:
 - <img width="772" height="208" alt="image" src="https://github.com/user-attachments/assets/b1f0e9e7-f08d-480f-948c-5d9d32058cd1" />
@@ -126,14 +128,20 @@ Sebelum memulai coding, ada baiknya untuk memperbarui data di lokal dengan cara:
 - Jalankan <code>git checkout master</code>
 - Lalu <code>git pull origin master</code>
 
-## Deployment
-Sudah selesai codingnya? waktunya deployment!
-- Sebelum deploy, silahkan ke file app.json > lalu naikkan versinya, misal jika sekarang versi 1.1.1 maka selanjutnya versi 1.1.2 (jangan pernah lupa!)
+## Pull Request
+Sudah selesai codingnya? waktunya pull request!
+- Sebelum pull request, silahkan ke file app.json > lalu naikkan versinya, misal jika sekarang versi 1.1.1 maka selanjutnya versi 1.1.2 (jangan pernah lupa!)
 - Buat branch Anda sendiri dengan cara <code>git checkout -b [nama-branch]</code>
 - Jalankan <code>git add .</code>
 - Lalu <code>git commit -m [pesan commit]</code>, gunakan commit message yang clear
 - Push ke github dengan cara <code>git push -u [nama-branch]</code>
 - Jika sudah, silahkan buat PR (Pull Request) di github dan akan direview
+
+## Deployment
+Deployment akan saya lakukan sendiri setelah review disetujui
+
+## Kontak
+<a href="https://telegram.me/kcpix" target="_blank"><img src="https://storage.letterto.site/assets/telegram-svgrepo-com.svg" width="50" align="middle" alt="Telegram Logo" /></a>
 
 ## Thanks
 Terimakasih telah ikut membantu berkontribusi dalam proyek ini, mari kita membuat proyek tetap hidup dan mudah bagi semua orang.
