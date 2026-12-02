@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="http://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg" width="120" align="middle" alt="Logo Stm" /></a>
+  <a href="http://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg?=v2" width="120" align="middle" alt="Logo Stm" /></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://reactnative.dev/" target="_blank"><img src="https://storage.letterto.site/assets/react_native.svg" width="120" align="middle" alt="ReactNative Logo" /></a>
 </p>
