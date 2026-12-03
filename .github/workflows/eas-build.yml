@@ -1,6 +1,7 @@
 name: EAS Build Android (Production)
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
@@ -25,7 +26,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
 
       - name: Install dependencies
