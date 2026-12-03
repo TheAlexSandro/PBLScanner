@@ -137,9 +137,6 @@ Sudah selesai codingnya? waktunya pull request!
 - Push ke github dengan cara <code>git push -u [nama-branch]</code>
 - Jika sudah, silahkan buat PR (Pull Request) di github dan akan direview
 
-## Deployment
-Deployment akan saya lakukan sendiri setelah review disetujui
-
 ## Kontak
 <a href="https://telegram.me/kcpix" target="_blank"><img src="https://storage.letterto.site/assets/telegram-svgrepo-com.svg" width="50" align="middle" alt="Telegram Logo" /></a>
 
