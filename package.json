@@ -1,7 +1,25 @@
 {
   "name": "pblticketscanner-reactnative",
-  "version": "1.0.0",
+  "description": "Kode sumber aplikasi scanner pblsmekensa",
+  "version": "1.1.1",
+  "author": "pblsmekensa org",
   "main": "index.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pblsmekensa/PBLScanner.git"
+  },
+  "keywords": ["android", "react-native", "expo", "typescript", "nodejs"],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pblsmekensa/PBLScanner/issues"
+  },
+  "homepage": "https://github.com/pblsmekensa/PBLScanner#readme",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
   "dependencies": {
     "@expo/env": "^2.6.0",
     "@expo/vector-icons": "^15.0.2",
@@ -38,12 +56,5 @@
     "@types/react": "~19.3.0",
     "eas-cli": "^27.11.0",
     "typescript": "~6.0.3"
-  },
-  "scripts": {
-    "start": "expo start",
-    "android": "expo run:android",
-    "ios": "expo run:ios",
-    "web": "expo start --web"
-  },
-  "private": true
+  }
 }
